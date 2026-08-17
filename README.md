@@ -15,3 +15,4 @@ that display useful system information.
 - system_info.sh - displays system information
 
 - disk_info.sh - displays disk information
+- process_info.sh - displays running processes
